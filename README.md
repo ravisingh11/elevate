@@ -59,7 +59,7 @@ See [validation](VALIDATION.md) for the review summary and known limitations, an
 
 ## Migration from Binomial
 
-The former `binomial-` skill names are now `elevate-`. Install the renamed folders and update any saved commands or references. The former [Binomial repository](https://github.com/ravisingh11/binomial) remains available for existing links.
+The former `binomial-` skill names are now `elevate-`. Install the renamed folders and update any saved commands or references.
 
 ## Installation
 
@@ -73,4 +73,4 @@ Copy the complete folder for each skill you want into your assistant's skill dir
 
 ## License
 
-Copyright (c) 2026 Binomial. Released under the [MIT License](https://github.com/ravisingh11/binomial/blob/main/LICENSE). [Source credits](https://github.com/ravisingh11/binomial/blob/main/SOURCE_NOTICES.md).
+Copyright (c) 2026 Binomial. Released under the [MIT License](https://github.com/ravisingh11/elevate/blob/main/LICENSE). [Source credits](https://github.com/ravisingh11/elevate/blob/main/SOURCE_NOTICES.md).
