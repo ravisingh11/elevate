@@ -3,7 +3,7 @@ name: binomial-ios-release-qa
 description: "Review iOS release QA using supplied source, artifacts, screenshots and test records offline; identify missing device and integration evidence."
 ---
 
-# Binomial iOS Release QA
+# Elevate iOS Release QA
 
 Qualify the supplied candidate within the available local evidence. Do not operate a device, contact a service or perform a release.
 

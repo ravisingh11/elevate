@@ -3,7 +3,7 @@ name: binomial-app-store-readiness-review
 description: "Audit supplied app source, release artifacts and store-evidence exports offline; produce a scoped go/no-go report without contacting stores."
 ---
 
-# Binomial App Store Readiness Review
+# Elevate App Store Readiness Review
 
 Identify the app, platform, candidate revision, version/build, intended release channel, required gates and evidence dates. Review only the requested surface; fixes require a separate implementation request.
 

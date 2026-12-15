@@ -1,6 +1,6 @@
-# Binomial Skills
+# Elevate Skills
 
-Focused skills from [Binomial](https://binomial.network) for software review, quality, documentation and release preparation.
+Focused skills from [Elevate](https://binomial.network) for software review, quality, documentation and release preparation.
 
 ## Skills
 

@@ -3,7 +3,7 @@ name: binomial-linked-app-architecture-review
 description: "Review supplied app and shared-library architecture offline, focusing on ownership, contracts, compatibility and testability."
 ---
 
-# Binomial Linked App Architecture Review
+# Elevate Linked App Architecture Review
 
 Use when recurring defects or broad refactors suggest a boundary problem. Return recommendations, not an implementation patch.
 

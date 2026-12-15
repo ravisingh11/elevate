@@ -3,7 +3,7 @@ name: binomial-ios-testflight-release-cycle
 description: "Prepare iOS beta release notes, version edits and a stage-by-stage evidence record locally; no uploads, account access or remote distribution."
 ---
 
-# Binomial iOS TestFlight Release Cycle
+# Elevate iOS TestFlight Release Cycle
 
 Prepare a beta release from supplied source and artifacts. This offline workflow does not upload a build, change store metadata, assign testers or confirm present availability.
 

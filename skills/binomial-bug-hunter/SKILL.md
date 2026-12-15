@@ -3,7 +3,7 @@ name: binomial-bug-hunter
 description: "Hunt for ordinary correctness, regression, lifecycle, or performance bugs across a codebase, feature, or change. Discover candidates, challenge the evidence independently when possible, and report grounded findings before authorized fixes."
 ---
 
-# Binomial Bug Hunter
+# Elevate Bug Hunter
 
 ## Scope
 
