@@ -3,7 +3,7 @@ name: binomial-security-audit-lite
 description: "Perform a bounded static application security review of authorization, secrets, injection risks, insecure defaults, and sensitive data handling."
 ---
 
-# Binomial Security Audit Lite
+# Elevate Security Audit Lite
 
 Take a scoped diff or file set, deployment and identity assumptions if available, and any authorized evidence. If the target is missing, request it. If context is incomplete, review available surfaces and mark affected conclusions needs-context.
 

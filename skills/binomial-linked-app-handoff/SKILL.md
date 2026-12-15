@@ -3,7 +3,7 @@ name: binomial-linked-app-handoff
 description: "Create a local continuation brief for app and shared-library work from supplied source, change records and validation evidence."
 ---
 
-# Binomial Linked App Handoff
+# Elevate Linked App Handoff
 
 Capture enough state for another person to continue without replaying the conversation. Write in chat or a requested local file; do not send or post the handoff.
 

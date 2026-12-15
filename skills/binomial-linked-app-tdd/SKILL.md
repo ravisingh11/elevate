@@ -3,7 +3,7 @@ name: binomial-linked-app-tdd
 description: "Run a local red-green-refactor loop at app and shared-library seams using offline tooling and synthetic fixtures."
 ---
 
-# Binomial Linked App TDD
+# Elevate Linked App TDD
 
 Let a behavior-level failure lead the change.
 

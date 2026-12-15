@@ -3,7 +3,7 @@ name: binomial-app-store-launch-studio
 description: "Prepare a local app-launch packet from supplied product facts, screenshots and release evidence; no hosted tools, third-party assets or publication."
 ---
 
-# Binomial App Store Launch Studio
+# Elevate App Store Launch Studio
 
 Create coherent launch material from the actual app and approved product facts. Identify the app, candidate build, platforms, locales, audience, deliverables and stopping point.
 

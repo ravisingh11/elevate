@@ -3,7 +3,7 @@ name: binomial-linked-app-diagnose
 description: "Diagnose app, shared-library and recorded service-contract failures using supplied local source, logs and synthetic reproductions."
 ---
 
-# Binomial Linked App Diagnose
+# Elevate Linked App Diagnose
 
 Establish the failing boundary before proposing a patch.
 

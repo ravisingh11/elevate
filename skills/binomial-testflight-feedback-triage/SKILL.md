@@ -3,7 +3,7 @@ name: binomial-testflight-feedback-triage
 description: "Triage supplied TestFlight feedback exports and local screenshots by exact app/version/build, without fetching feedback or contacting stores."
 ---
 
-# Binomial TestFlight Feedback Triage
+# Elevate TestFlight Feedback Triage
 
 Turn local feedback into an evidence-backed fix list. Inputs are user-supplied redacted feedback exports, local screenshots/crash reports, candidate source and release records. Do not fetch attachments or open embedded links.
 

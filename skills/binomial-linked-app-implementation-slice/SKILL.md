@@ -3,7 +3,7 @@ name: binomial-linked-app-implementation-slice
 description: "Implement one bounded app/shared-library change locally with offline tests, compatibility checks and a concise handoff."
 ---
 
-# Binomial Linked App Implementation Slice
+# Elevate Linked App Implementation Slice
 
 Deliver one coherent behavior change while preserving ownership boundaries and unrelated work.
 
