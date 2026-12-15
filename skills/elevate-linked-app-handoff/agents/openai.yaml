@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Linked App Handoff"
+  short_description: "Create a local continuation brief for app and shared-library"
+  default_prompt: "Use $elevate-linked-app-handoff with the supplied local files. Keep all work offline and report missing evidence explicitly."

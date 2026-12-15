@@ -11,14 +11,14 @@ class PackageChecks(unittest.TestCase):
         self.temp = TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        self.name = "binomial-example"
+        self.name = "elevate-example"
         self.base = self.root / "skills" / self.name
         (self.base / "references").mkdir(parents=True)
         (self.base / "agents").mkdir()
         (self.root / "LICENSE").write_text("Fictional test license\n")
         (self.base / "LICENSE").write_text("Fictional test license\n")
         (self.base / "SKILL.md").write_text(
-            "---\nname: binomial-example\ndescription: Review supplied evidence.\n---\n"
+            "---\nname: elevate-example\ndescription: Review supplied evidence.\n---\n"
             "[Example](references/worked-examples.md)\n"
         )
         (self.base / "references/worked-examples.md").write_text("Fictional example.\n")

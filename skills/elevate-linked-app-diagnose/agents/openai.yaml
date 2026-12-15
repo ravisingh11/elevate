@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Linked App Diagnose"
+  short_description: "Diagnose app, shared-library and recorded service-contract f"
+  default_prompt: "Use $elevate-linked-app-diagnose with the supplied local files. Keep all work offline and report missing evidence explicitly."

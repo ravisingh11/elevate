@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Dependency Risk Review"
+  short_description: "Review dependencies for security and churn"
+  default_prompt: "Use $elevate-dependency-risk-review to inspect this repository’s dependencies for vulnerability exposure, upgrade risk, and stale package hazards using only supplied local files and evidence."

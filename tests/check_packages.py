@@ -9,9 +9,9 @@ import stat
 from urllib.parse import unquote, urlsplit
 
 SKILLS = (
-    "binomial-api-contract-auditor",
-    "binomial-dependency-remediation",
-    "binomial-ruleset-governance",
+    "elevate-api-contract-auditor",
+    "elevate-dependency-remediation",
+    "elevate-ruleset-governance",
 )
 PRIVATE_PATHS = ("/Users/", "/home/", "_shared-project-ops", "~/.codex", "~/.agents")
 

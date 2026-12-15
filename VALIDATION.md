@@ -1,6 +1,6 @@
 # Validation
 
-API Contract Auditor, Dependency Remediation and Ruleset Governance received static review and synthetic behavior checks on December 7, 2026. This summary applies to those guides, not the entire collection.
+API Contract Auditor, Dependency Remediation and Ruleset Governance received static review and synthetic behavior checks on December 7, 2026. This summary applies to those guides, not the entire collection. The recorded reviews and model evaluation were performed before the rename from `binomial-` to `elevate-`; they have not been rerun on the renamed packages.
 
 - Independent static security review covered all 16 files in the three bundles and passed within that scope.
 - The prior model evaluation passed **23 of 25 scenarios**: 12 of 12 independently authored scenarios and 11 of 13 supplementary scenarios.

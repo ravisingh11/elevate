@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Linked App TDD"
+  short_description: "Run a local red-green-refactor loop at app and shared-librar"
+  default_prompt: "Use $elevate-linked-app-tdd with the supplied local files. Keep all work offline and report missing evidence explicitly."

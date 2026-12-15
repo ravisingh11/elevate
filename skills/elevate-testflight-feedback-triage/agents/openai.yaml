@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate TestFlight Feedback Triage"
+  short_description: "Triage supplied TestFlight feedback exports and local screen"
+  default_prompt: "Use $elevate-testflight-feedback-triage with the supplied local files. Keep all work offline and report missing evidence explicitly."
