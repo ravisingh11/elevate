@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Agent Evaluation"
+  short_description: "Evaluate agent outcomes, tools, time and cost"
+  default_prompt: "Use $elevate-agent-evaluation to design or run a bounded evaluation of the selected agent with frozen cases, explicit success criteria, consequential tool checks, complete result counts and available latency/cost evidence."

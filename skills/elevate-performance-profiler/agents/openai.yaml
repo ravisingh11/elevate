@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Performance Profiler"
+  short_description: "Measure bottlenecks and verify improvements"
+  default_prompt: "Use $elevate-performance-profiler to profile the selected slow operation, establish a comparable baseline, test a causal improvement when requested, and report measurements, correctness and tradeoffs."

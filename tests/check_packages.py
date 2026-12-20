@@ -1,4 +1,4 @@
-"""Read-only structural checks for the three evaluated review guides.
+"""Read-only structural checks for eight selected skill bundles.
 
 This does not execute skills, validate behavior, or fetch external references.
 """
@@ -8,11 +8,19 @@ import re
 import stat
 from urllib.parse import unquote, urlsplit
 
-SKILLS = (
+EVALUATED_SKILLS = (
     "elevate-api-contract-auditor",
     "elevate-dependency-remediation",
     "elevate-ruleset-governance",
 )
+WORKFLOW_SKILLS = (
+    "elevate-browser-journey-qa",
+    "elevate-scheduled-job-reliability",
+    "elevate-deployment-troubleshooter",
+    "elevate-performance-profiler",
+    "elevate-agent-evaluation",
+)
+SKILLS = EVALUATED_SKILLS + WORKFLOW_SKILLS
 PRIVATE_PATHS = ("/Users/", "/home/", "_shared-project-ops", "~/.codex", "~/.agents")
 
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Scheduled Job Reliability"
+  short_description: "Diagnose missed jobs and verify fresh results"
+  default_prompt: "Use $elevate-scheduled-job-reliability to trace the selected scheduled job from its intended occurrence to durable fresh output, identify the failed stage, and verify any authorized repair without duplicating effects."

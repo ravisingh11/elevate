@@ -7,6 +7,8 @@ The original Binomial skill material is distributed under the MIT License. The r
 
 ## Third-party provenance and credit
 
+The five runtime workflow guides are original Elevate contributions. Their package references credit the technical documentation used for browser assertions, scheduler semantics, source-connected builds, performance measurement, and agent evaluation. No third-party skill bundle or helper was copied into these packages.
+
 These documents inform the bundled guidance. Each upstream document retains its own terms.
 
 - The commit message guide paraphrases the [Conventional Commits 1.0.0 specification](https://www.conventionalcommits.org/en/v1.0.0/) by the Conventional Commits project and contributors. The upstream specification carries its own license.

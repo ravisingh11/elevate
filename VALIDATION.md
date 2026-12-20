@@ -14,4 +14,10 @@ These results are a small synthetic check, not proof of production safety, host 
 
 ## Useful checks
 
-See [tests](tests/README.md) for the portable structural checker, its regression tests, and the 25 reusable review scenarios. Running the structural tests does not rerun or reproduce the prior model evaluation.
+Browser Journey QA, Scheduled Job Reliability, Deployment Troubleshooter, Performance Profiler, and Agent Evaluation were added on December 20, 2026. Their five standalone bundles pass the structural checker and isolated-copy reference/frontmatter/metadata checks. The checker now covers eight bundles, and its eight existing regression tests pass. The original 34 skill packages remain unchanged.
+
+The guides include [20 author-written synthetic workflow scenarios](tests/workflow-cases.json), four per new guide. A separate assistant received the complete bundles and the prompt/artifacts for ten selected cases, two per guide, with repository-level expected/forbidden criteria withheld. The guide author graded the returned reasoning and test plans; all ten met the selected criteria. The other ten cases were not run. This is a small development forward-check: cases were written with the guides and some overlap their worked examples. It is not a held-out or independently authored benchmark.
+
+No real browser journey, scheduler recovery, deployment, performance workload, or external agent-evaluation batch was executed. The historical 23-of-25 result above does not apply to these guides.
+
+See [tests](tests/README.md) for the portable structural checker, its regression tests, the 25 historical review scenarios, and the 20 workflow scenarios. Running the structural tests does not rerun or reproduce the prior model evaluation.
