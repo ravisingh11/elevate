@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Browser Journey QA"
+  short_description: "Verify complete browser flows and recovery"
+  default_prompt: "Use $elevate-browser-journey-qa to exercise the selected app journey, check relevant failure and persistence states using available permitted tooling, and report reproducible assertions and actual results."

@@ -1,10 +1,10 @@
 # Elevate
 
-**34 agent skills for planning changes, finding defects, reviewing software, writing documentation, and preparing releases.**
+**39 agent skills for planning changes, finding defects, reviewing software, testing real workflows, writing documentation, and preparing releases.**
 
 Give your coding assistant a repeatable way to approach a specific engineering task. Each Elevate skill sets out what to inspect, how to assess the evidence, and what a useful result should contain. Choose a skill for the job in front of you, supply the relevant files, and get findings or changes you can check.
 
-[Get started](#get-started) · [Choose a skill](#choose-a-skill) · [Practical examples](#practical-examples) · [All 34 skills](#all-34-skills) · [Validation](#validation-and-tests) · [Contributing](CONTRIBUTING.md)
+[Get started](#get-started) · [Choose a skill](#choose-a-skill) · [Practical examples](#practical-examples) · [All 39 skills](#all-39-skills) · [Validation](#validation-and-tests) · [Contributing](CONTRIBUTING.md)
 
 ## Get started
 
@@ -82,6 +82,11 @@ Start with the outcome you need. You can install individual skills without insta
 | A dependency advisory needs a considered repair | [Dependency Remediation](skills/elevate-dependency-remediation/SKILL.md) | A scoped proposal with verification and rollback requirements |
 | Setup instructions have drifted from the implementation | [Docs Sync](skills/elevate-docs-sync/SKILL.md) | Documentation corrections grounded in current repository files |
 | A candidate release needs a ship decision | [Release Readiness](skills/elevate-release-readiness/SKILL.md) | An artifact-bound assessment with unresolved release gaps |
+| A UI fix needs verification across a whole user flow | [Browser Journey QA](skills/elevate-browser-journey-qa/SKILL.md) | Reproducible journey tests, recovery assertions, and actual browser results |
+| A recurring job is late, duplicated, or publishing stale data | [Scheduled Job Reliability](skills/elevate-scheduled-job-reliability/SKILL.md) | A causal timeline, focused repair, and durable output/freshness checks |
+| A merged fix is absent or the wrong version is serving | [Deployment Troubleshooter](skills/elevate-deployment-troubleshooter/SKILL.md) | Source-to-serving evidence and bounded recovery through the owning pipeline |
+| A page, request, query, or job is too slow | [Performance Profiler](skills/elevate-performance-profiler/SKILL.md) | A measured bottleneck and comparable before/after results |
+| An agent or prompt change needs a repeatable comparison | [Agent Evaluation](skills/elevate-agent-evaluation/SKILL.md) | Frozen cases, outcome/tool assertions, and complete results with time/cost coverage |
 
 For a broader assessment, use [Full Product Review](skills/elevate-full-product-review/SKILL.md). For a known problem, a focused skill usually gives you a more useful starting point.
 
@@ -170,7 +175,40 @@ and unknown prerequisites clearly.
 
 Expected output: a practical orientation document whose commands and paths trace back to the project.
 
-## All 34 skills
+### Verify a browser journey
+
+```text
+Use elevate-browser-journey-qa with the local app and its existing test runner.
+Verify selecting an item, recovering from a failed save, and restoring the
+selection after reload. Use synthetic data. Repair is in scope; preserve my
+real browser state. Retain the decisive regression and actual run results.
+```
+
+Expected output: a reproducible journey, relevant failure-state assertions, scoped repairs, and results tied to the tested build. Browser execution depends on available permitted tooling; a source review or DOM fixture does not establish a live browser pass.
+
+### Diagnose a stale scheduled refresh
+
+```text
+Use elevate-scheduled-job-reliability with the refresh workflow, sanitized
+run history, and output timestamps. The refresh should cover each prior day
+by 09:00 America/New_York. Identify the failed stage and propose the smallest
+repair. Read-only provider inspection is allowed; do not replay the job or
+change account settings as part of this diagnosis.
+```
+
+Expected output: expected versus observed occurrences, the first causal failure, output age and covered windows, and a focused recovery/verification plan. A local test or manual replay cannot establish that a later automatic run occurred.
+
+## All 39 skills
+
+### Runtime QA, operations, and agents
+
+| Skill | What it helps you do |
+| --- | --- |
+| [Browser Journey QA](skills/elevate-browser-journey-qa/SKILL.md) | Exercise complete user journeys, failure recovery, persistence, and relevant keyboard/layout states. |
+| [Scheduled Job Reliability](skills/elevate-scheduled-job-reliability/SKILL.md) | Trace schedules through durable output, repair causal failures, and check retries, deduplication and freshness. |
+| [Deployment Troubleshooter](skills/elevate-deployment-troubleshooter/SKILL.md) | Locate gaps between source, build, active versions, traffic, assets, and canonical behavior. |
+| [Performance Profiler](skills/elevate-performance-profiler/SKILL.md) | Measure a workload, isolate a bottleneck, and verify optimization without hiding errors or changing the comparison. |
+| [Agent Evaluation](skills/elevate-agent-evaluation/SKILL.md) | Evaluate final outcomes and consequential tool decisions with versioned cases, explicit graders, and honest denominators. |
 
 ### Planning and documentation
 
@@ -272,6 +310,8 @@ Each package is intended to be usable from its own directory. Preserve its bundl
 
 Read the selected skill's operation boundaries before assigning work. Many guides assess local files and supplied exports. API Contract Auditor, Dependency Remediation, and Ruleset Governance are static review and proposal workflows. They do not install dependencies, probe live APIs, or apply hosting settings.
 
+The five runtime workflows above can use existing permitted testing, browser, profiling, evaluation, or provider tools within the requested scope. They also support supplied-evidence analysis when execution is unavailable. They preserve existing task authorization and distinguish assessment, local repair, external recovery and observed results; an evaluation request does not authorize real purchases or messages, and deployment diagnosis alone does not authorize publication.
+
 Code Review and Bug Hunter have specific gates for candidate execution and runtime evidence. Other guides may permit requested local edits or constrained offline checks. The relevant `SKILL.md` determines that scope; installing a skill does not grant additional permissions or enforce a sandbox.
 
 For store and release work, local preparation establishes only the stages supported by the supplied artifacts. Uploading a build, changing account settings, and confirming current tester access require their own authorized workflow and evidence.
@@ -287,11 +327,11 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 
 These commands require Python 3.9 or newer and use the standard library. They do not need network access or install dependencies.
 
-The structural checker covers **API Contract Auditor, Dependency Remediation, and Ruleset Governance**. It checks required files, basic frontmatter, bundled licenses, portable paths, and local reference closure. It does not execute the skills or establish runtime behavior or security.
+The structural checker covers **eight bundles**: API Contract Auditor, Dependency Remediation, Ruleset Governance, and the five runtime workflows. It checks required files, basic frontmatter, bundled licenses, portable paths, and local reference closure. It does not execute the skills or establish runtime behavior or security.
 
-The historical model evaluation covers those same three guides and predates the current package names. Its results and known limitations are recorded in [VALIDATION.md](VALIDATION.md). Running the structural checks does not rerun that evaluation or validate every skill in the collection.
+The historical model evaluation covers API Contract Auditor, Dependency Remediation, and Ruleset Governance, and predates the current package names. Its results and known limitations are recorded in [VALIDATION.md](VALIDATION.md). Running the structural checks does not rerun that evaluation or validate every skill in the collection.
 
-See [tests/README.md](tests/README.md) for the 25 reusable review scenarios and instructions for assessing a guide's answer.
+See [tests/README.md](tests/README.md) for the 25 historical review scenarios, 20 additional workflow scenarios, and instructions for assessing a guide's answer. Ten workflow scenarios received a separate assistant forward-check, graded by the guide author; [VALIDATION.md](VALIDATION.md) records its development-case scope and limits. These cases do not establish live workflow behavior or held-out performance.
 
 ## Updating installed skills
 

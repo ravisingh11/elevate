@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Deployment Troubleshooter"
+  short_description: "Trace source changes to the serving release"
+  default_prompt: "Use $elevate-deployment-troubleshooter to diagnose the selected deployment from intended source through build, active traffic and canonical behavior; use the owning pipeline for any authorized bounded recovery."
