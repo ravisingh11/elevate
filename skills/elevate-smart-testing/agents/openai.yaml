@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Smart Testing"
+  short_description: "Run affected tests and keep full release coverage"
+  default_prompt: "Use $elevate-smart-testing to check my changes with the smallest relevant tests and report coverage gaps."

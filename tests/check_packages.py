@@ -1,4 +1,4 @@
-"""Read-only structural checks for eight selected skill bundles.
+"""Read-only structural checks for nine selected skill bundles.
 
 This does not execute skills, validate behavior, or fetch external references.
 """
@@ -20,7 +20,7 @@ WORKFLOW_SKILLS = (
     "elevate-performance-profiler",
     "elevate-agent-evaluation",
 )
-SKILLS = EVALUATED_SKILLS + WORKFLOW_SKILLS
+SKILLS = EVALUATED_SKILLS + WORKFLOW_SKILLS + ("elevate-smart-testing",)
 PRIVATE_PATHS = ("/Users/", "/home/", "_shared-project-ops", "~/.codex", "~/.agents")
 
 
