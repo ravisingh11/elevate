@@ -1,4 +1,0 @@
-interface:
-  display_name: "Elevate Headless Delivery Review"
-  short_description: "Review delivery across web and native readers"
-  default_prompt: "Use $elevate-headless-review to review one article journey across the service and all available clients and prioritize evidence-backed gaps."

@@ -1,10 +1,10 @@
 # Elevate
 
-**44 agent skills for planning changes, finding defects, reviewing software, testing real workflows, writing documentation, and preparing releases.**
+**39 agent skills for planning changes, finding defects, reviewing software, testing real workflows, writing documentation, and preparing releases.**
 
 Give your coding assistant a repeatable way to approach a specific engineering task. Each Elevate skill sets out what to inspect, how to assess the evidence, and what a useful result should contain. Choose a skill for the job in front of you, supply the relevant files, and get findings or changes you can check.
 
-[Get started](#get-started) · [Choose a skill](#choose-a-skill) · [Practical examples](#practical-examples) · [All 44 skills](#all-44-skills) · [Validation](#validation-and-tests) · [Contributing](CONTRIBUTING.md)
+[Get started](#get-started) · [Choose a skill](#choose-a-skill) · [Practical examples](#practical-examples) · [All 39 skills](#all-39-skills) · [Validation](#validation-and-tests) · [Contributing](CONTRIBUTING.md)
 
 ## Get started
 
@@ -198,7 +198,7 @@ change account settings as part of this diagnosis.
 
 Expected output: expected versus observed occurrences, the first causal failure, output age and covered windows, and a focused recovery/verification plan. A local test or manual replay cannot establish that a later automatic run occurred.
 
-## All 44 skills
+## All 39 skills
 
 ### Runtime QA, operations, and agents
 
@@ -252,16 +252,6 @@ Expected output: expected versus observed occurrences, the first causal failure,
 | [Repo Admin Hygiene](skills/elevate-repo-admin-hygiene/SKILL.md) | Assess supplied repository settings and draft precise administrative proposals. |
 | [Ruleset Governance](skills/elevate-ruleset-governance/SKILL.md) | Review protection exports, required checks, bypass scope, and recovery requirements. |
 | [Observability Gap Review](skills/elevate-observability-gap-review/SKILL.md) | Find missing logs, metrics, traces, request IDs, and diagnostic evidence. |
-
-### Headless content delivery
-
-| Skill | Purpose |
-| --- | --- |
-| [Headless Quickstart](skills/elevate-headless-quickstart/SKILL.md) | Generate and verify an independent web or mobile starter from a local template, sample edition and public branding settings. |
-| [GraphQL Operations](skills/elevate-graphql-operations/SKILL.md) | Discover available fields and build read-only GraphQL feed and detail operations for a content API. |
-| [Content Mapping](skills/elevate-content-mapping/SKILL.md) | Map CMS records and rich editorial blocks into a stable reader contract. |
-| [Publication Verification](skills/elevate-publish-verify/SKILL.md) | Verify a published content change across an API and multiple readers using a baseline, exact expected values, bounded polling and per-client evidence. |
-| [Headless Delivery Review](skills/elevate-headless-review/SKILL.md) | Review headless content delivery across web, native apps and server adapters. |
 
 ### Connected apps and shared libraries
 
@@ -337,7 +327,7 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 
 These commands require Python 3.9 or newer and use the standard library. They do not need network access or install dependencies.
 
-The structural checker covers **thirteen bundles**: API Contract Auditor, Dependency Remediation, Ruleset Governance, the five runtime workflows and the five headless content guides. It checks required files, basic frontmatter, bundled licenses, portable paths, and local reference closure. It does not execute the skills or establish runtime behavior or security.
+The structural checker covers **eight bundles**: API Contract Auditor, Dependency Remediation, Ruleset Governance, and the five runtime workflows. It checks required files, basic frontmatter, bundled licenses, portable paths, and local reference closure. It does not execute the skills or establish runtime behavior or security.
 
 The historical model evaluation covers API Contract Auditor, Dependency Remediation, and Ruleset Governance, and predates the current package names. Its results and known limitations are recorded in [VALIDATION.md](VALIDATION.md). Running the structural checks does not rerun that evaluation or validate every skill in the collection.
 
