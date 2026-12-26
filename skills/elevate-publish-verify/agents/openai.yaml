@@ -1,4 +1,0 @@
-interface:
-  display_name: "Elevate Publication Verification"
-  short_description: "Verify a change across reader surfaces"
-  default_prompt: "Use $elevate-publish-verify to compare the original and revised story across the delivery API and each requested reader."

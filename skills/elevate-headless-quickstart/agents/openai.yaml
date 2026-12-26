@@ -1,4 +1,0 @@
-interface:
-  display_name: "Elevate Headless Quickstart"
-  short_description: "Generate independent sample readers"
-  default_prompt: "Use $elevate-headless-quickstart to create an independently runnable sample reader from this template and verify the first story."

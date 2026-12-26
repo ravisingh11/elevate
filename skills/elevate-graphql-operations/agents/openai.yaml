@@ -1,4 +1,0 @@
-interface:
-  display_name: "Elevate GraphQL Operations"
-  short_description: "Validate content queries against a schema"
-  default_prompt: "Use $elevate-graphql-operations to check a content schema and produce compatible list and detail queries with sample variables."
