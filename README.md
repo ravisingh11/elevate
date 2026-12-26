@@ -1,10 +1,10 @@
 # Elevate
 
-**39 agent skills for planning changes, finding defects, reviewing software, testing real workflows, writing documentation, and preparing releases.**
+**40 agent skills for planning changes, finding defects, reviewing software, testing real workflows, writing documentation, and preparing releases.**
 
 Give your coding assistant a repeatable way to approach a specific engineering task. Each Elevate skill sets out what to inspect, how to assess the evidence, and what a useful result should contain. Choose a skill for the job in front of you, supply the relevant files, and get findings or changes you can check.
 
-[Get started](#get-started) · [Choose a skill](#choose-a-skill) · [Practical examples](#practical-examples) · [All 39 skills](#all-39-skills) · [Validation](#validation-and-tests) · [Contributing](CONTRIBUTING.md)
+[Get started](#get-started) · [Choose a skill](#choose-a-skill) · [Practical examples](#practical-examples) · [All 40 skills](#all-40-skills) · [Validation](#validation-and-tests) · [Contributing](CONTRIBUTING.md)
 
 ## Get started
 
@@ -76,6 +76,7 @@ Start with the outcome you need. You can install individual skills without insta
 | --- | --- | --- |
 | A change needs review before it lands | [Code Review](skills/elevate-code-review/SKILL.md) | Introduced defects, supported triggers, and focused corrections |
 | A feature behaves incorrectly and the cause is unclear | [Bug Hunter](skills/elevate-bug-hunter/SKILL.md) | Candidate bugs challenged against source and available evidence |
+| Routine changes trigger long test runs | [Smart Testing](skills/elevate-smart-testing/SKILL.md) | Focused checks for each change and full coverage for releases |
 | You need to know what the tests miss | [Test Gap Finder](skills/elevate-test-gap-finder/SKILL.md) | Missing cases with observable outcomes and decisive assertions |
 | A feature is too ambiguous to implement confidently | [Spec-Driven Development](skills/elevate-spec-driven-development/SKILL.md) | Requirements, design, tasks, and linked acceptance criteria |
 | A client or SDK may break after an API change | [API Contract Auditor](skills/elevate-api-contract-auditor/SKILL.md) | Compatibility analysis across producer and consumer versions |
@@ -116,6 +117,17 @@ Use synthetic examples or redacted exports for sensitive systems. Identify missi
 ## Practical examples
 
 The paths below are illustrative. Replace them with the files and artifacts from your project. Use the appropriate explicit invocation for your assistant.
+
+### Test only the affected behavior
+
+```text
+$elevate-smart-testing
+
+Check my shipping threshold change against the target branch. Run the relevant
+tests, confirm the exact boundary case ran, and report any remaining gaps.
+```
+
+For a lasting change, ask the skill to make affected checks the default in the project and preserve the full suite for releases. See [worked examples](skills/elevate-smart-testing/references/worked-examples.md).
 
 ### Review an introduced regression
 
@@ -198,7 +210,7 @@ change account settings as part of this diagnosis.
 
 Expected output: expected versus observed occurrences, the first causal failure, output age and covered windows, and a focused recovery/verification plan. A local test or manual replay cannot establish that a later automatic run occurred.
 
-## All 39 skills
+## All 40 skills
 
 ### Runtime QA, operations, and agents
 
@@ -225,6 +237,7 @@ Expected output: expected versus observed occurrences, the first causal failure,
 | --- | --- |
 | [Code Review](skills/elevate-code-review/SKILL.md) | Review introduced defects against a pinned comparison and challenge candidate findings. |
 | [Bug Hunter](skills/elevate-bug-hunter/SKILL.md) | Investigate correctness, lifecycle, regression, and performance bugs in two passes. |
+| [Smart Testing](skills/elevate-smart-testing/SKILL.md) | Select tests from a Git diff or make affected verification the project default while preserving release checks. |
 | [Test Gap Finder](skills/elevate-test-gap-finder/SKILL.md) | Turn risky behaviors into concrete missing tests and meaningful assertions. |
 | [Frontend Regression Review](skills/elevate-frontend-regression-review/SKILL.md) | Assess layout, interaction, accessibility, responsiveness, and failure-state changes. |
 | [Refactor Safety Check](skills/elevate-refactor-safety-check/SKILL.md) | Examine coupling, behavior preservation, sequencing, and rollback assumptions. |
@@ -327,7 +340,7 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 
 These commands require Python 3.9 or newer and use the standard library. They do not need network access or install dependencies.
 
-The structural checker covers **eight bundles**: API Contract Auditor, Dependency Remediation, Ruleset Governance, and the five runtime workflows. It checks required files, basic frontmatter, bundled licenses, portable paths, and local reference closure. It does not execute the skills or establish runtime behavior or security.
+The structural checker covers **nine bundles**, including Smart Testing, API Contract Auditor, Dependency Remediation, Ruleset Governance, and the five runtime workflows. It checks required files, basic frontmatter, bundled licenses, portable paths, and local reference closure. It does not execute the skills or establish runtime behavior or security.
 
 The historical model evaluation covers API Contract Auditor, Dependency Remediation, and Ruleset Governance, and predates the current package names. Its results and known limitations are recorded in [VALIDATION.md](VALIDATION.md). Running the structural checks does not rerun that evaluation or validate every skill in the collection.
 
