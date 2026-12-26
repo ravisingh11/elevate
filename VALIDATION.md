@@ -21,3 +21,7 @@ The guides include [20 author-written synthetic workflow scenarios](tests/workfl
 No real browser journey, scheduler recovery, deployment, performance workload, or external agent-evaluation batch was executed. The historical 23-of-25 result above does not apply to these guides.
 
 See [tests](tests/README.md) for the portable structural checker, its regression tests, the 25 historical review scenarios, and the 20 workflow scenarios. Running the structural tests does not rerun or reproduce the prior model evaluation.
+
+## Headless content guides
+
+The five headless workflows add worked examples for independent project generation, GraphQL operations, content mapping, publication verification and delivery review. The structural suite checks all five packages. These checks do not establish live endpoint compatibility, successful publication or device rendering.
