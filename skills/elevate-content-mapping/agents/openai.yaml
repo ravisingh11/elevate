@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elevate Content Mapping"
+  short_description: "Map editorial data to a public contract"
+  default_prompt: "Use $elevate-content-mapping to map a sanitized editorial record to the public article model and prove compatibility with older readers."

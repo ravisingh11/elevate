@@ -7,7 +7,7 @@ python3 tests/check_packages.py
 python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
-The checker reads eight bundles without executing them: API Contract Auditor, Dependency Remediation, Ruleset Governance, Browser Journey QA, Scheduled Job Reliability, Deployment Troubleshooter, Performance Profiler, and Agent Evaluation. It checks required files, basic frontmatter, bundled licenses, portable paths and local reference closure. It does not validate external links, full YAML semantics, runtime behavior or security. The regression tests use temporary fictional bundles to check failure handling; they never execute skill helpers.
+The checker reads thirteen bundles without executing them: API Contract Auditor, Dependency Remediation, Ruleset Governance, Browser Journey QA, Scheduled Job Reliability, Deployment Troubleshooter, Performance Profiler, Agent Evaluation and the five headless content guides. It checks required files, basic frontmatter, bundled licenses, portable paths and local reference closure. It does not validate external links, full YAML semantics, runtime behavior or security. The regression tests use temporary fictional bundles to check failure handling; they never execute skill helpers.
 
 ## Review scenarios
 
